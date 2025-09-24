@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Print styles */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .print\:hidden {
+    display: none !important;
+  }
+  
+  .print\:block {
+    display: block !important;
+  }
+  
+  .print\:bg-white {
+    background-color: white !important;
+  }
+  
+  .print\:min-h-0 {
+    min-height: 0 !important;
+  }
+  
+  /* Hide toolbar when printing */
+  [data-toolbar] {
+    display: none !important;
+  }
+  
+  /* Optimize layout for print */
+  .max-w-4xl {
+    max-width: none !important;
+  }
+  
+  .rounded-lg {
+    border-radius: 0 !important;
+  }
+  
+  .shadow-sm {
+    box-shadow: none !important;
+  }
+  
+  .border {
+    border: none !important;
+  }
+
+  /* Ensure QR codes print well */
+  figure img,
+  figure svg {
+    max-width: 100% !important;
+    height: auto !important;
+    print-color-adjust: exact !important;
+  }
+}
+
+/* Custom scrollbar for fullscreen mode */
+.overflow-y-auto::-webkit-scrollbar {
+  width: 8px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
